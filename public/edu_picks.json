@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "name": "RRB NTPC Complete Study Guide",
+      "category": "Books",
+      "description": "Practice sets, previous papers & syllabus coverage for Railway exams.",
+      "searchQuery": "RRB NTPC complete study guide book"
+    },
+    {
+      "name": "SSC CGL Reasoning & Quantitative Aptitude",
+      "category": "Books",
+      "description": "Chapter-wise solved questions for SSC & Railway exams.",
+      "searchQuery": "SSC CGL reasoning quantitative aptitude book"
+    },
+    {
+      "name": "General Knowledge & Static GK Handbook",
+      "category": "Books",
+      "description": "Concise Indian polity, history, geography & science facts.",
+      "searchQuery": "Lucent General Knowledge latest edition book"
+    },
+    {
+      "name": "Scientific Calculator (Non-Programmable)",
+      "category": "Essentials",
+      "description": "Reliable dual-power calculator for math & engineering practice.",
+      "searchQuery": "Casio fx-991CW scientific calculator"
+    },
+    {
+      "name": "LED Study Desk Lamp (Eye-Care)",
+      "category": "Desk",
+      "description": "Adjustable brightness lamp for late-night reading without eye strain.",
+      "searchQuery": "LED rechargeable study desk lamp eye protection"
+    },
+    {
+      "name": "Over-Ear Study Headphones",
+      "category": "Audio",
+      "description": "Comfortable headphones for video lectures & audio briefings.",
+      "searchQuery": "over ear wireless headphones study lectures"
+    },
+    {
+      "name": "Ruled Revision Notebooks (Set of 6)",
+      "category": "Essentials",
+      "description": "Thick no-bleed pages for notes, formulas & daily current affairs.",
+      "searchQuery": "ruled notebooks set for competitive exam notes"
+    },
+    {
+      "name": "Whiteboard & Marker Set (Home Study)",
+      "category": "Desk",
+      "description": "Ideal for practicing math derivations, timelines & mind maps.",
+      "searchQuery": "study whiteboard with markers wall mount"
+    },
+    {
+      "name": "Digital Study Timer / Pomodoro Clock",
+      "category": "Desk",
+      "description": "Distraction-free countdown timer for mock tests & focused study.",
+      "searchQuery": "digital study timer pomodoro desk clock"
+    },
+    {
+      "name": "Ergonomic Laptop / Book Stand",
+      "category": "Desk",
+      "description": "Keeps books and screens at eye level during long study sessions.",
+      "searchQuery": "adjustable book reading stand ergonomic"
+    }
+  ]
+}
