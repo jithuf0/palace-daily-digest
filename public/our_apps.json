@@ -7,5 +7,12 @@
       "cta": "Install",
       "url": "https://play.google.com/store/apps/details?id=com.lordinn.tactivore"
     }
+    {
+      "badge": "OUR APP",
+      "title": "PDF TTS player",
+      "subtitle": "Listen to Your PDFs",
+      "cta": "Install",
+      "url": "https://play.google.com/store/apps/details?id=com.lordinn.pdf_player"
+    }
   ]
 }
