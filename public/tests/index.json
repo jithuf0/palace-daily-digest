@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "tests": [
+    {
+      "id": "rrb_ntpc_mini_1",
+      "title": "RRB NTPC Mini Mock Test #1",
+      "file": "rrb_ntpc_mock_1.json",
+      "questionCount": 15,
+      "durationMinutes": 15
+    },
+    {
+      "id": "rrb_science_drill_2",
+      "title": "RRB Science & GK Speed Drill #2",
+      "file": "rrb_science_2.json",
+      "questionCount": 10,
+      "durationMinutes": 10
+    }
+  ]
+}
