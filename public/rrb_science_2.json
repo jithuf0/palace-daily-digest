@@ -1,0 +1,89 @@
+{
+  "id": "rrb_science_drill_2",
+  "title": "RRB Science & GK Speed Drill #2",
+  "durationMinutes": 10,
+  "positiveMark": 1.0,
+  "negativeMark": 0.33,
+  "questions": [
+    {
+      "id": "s1",
+      "subject": "General Science",
+      "question": "Which blood group is known as the 'universal donor'?",
+      "options": ["AB+", "AB-", "O+", "O-"],
+      "correctIndex": 3,
+      "explanation": "O-negative blood lacks A, B, and Rh antigens, making it compatible for emergency transfusion to any recipient."
+    },
+    {
+      "id": "s2",
+      "subject": "General Science",
+      "question": "What is the chemical formula of baking soda?",
+      "options": ["Na₂CO₃", "NaHCO₃", "NaCl", "CaCO₃"],
+      "correctIndex": 1,
+      "explanation": "Baking soda is sodium bicarbonate (NaHCO₃). Na₂CO₃ is washing soda."
+    },
+    {
+      "id": "s3",
+      "subject": "General Science",
+      "question": "Which vitamin deficiency causes scurvy?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin C", "Vitamin D"],
+      "correctIndex": 2,
+      "explanation": "Scurvy is caused by severe deficiency of Vitamin C (ascorbic acid)."
+    },
+    {
+      "id": "s4",
+      "subject": "General Science",
+      "question": "What is the speed of light in vacuum (approximately)?",
+      "options": ["3 × 10⁶ m/s", "3 × 10⁷ m/s", "3 × 10⁸ m/s", "3 × 10⁹ m/s"],
+      "correctIndex": 2,
+      "explanation": "Light travels in vacuum at approximately 3 × 10⁸ m/s (299,792 km/s)."
+    },
+    {
+      "id": "s5",
+      "subject": "Indian Polity",
+      "question": "Who is known as the 'Father of the Indian Constitution'?",
+      "options": ["Mahatma Gandhi", "Dr. B. R. Ambedkar", "Dr. Rajendra Prasad", "Jawaharlal Nehru"],
+      "correctIndex": 1,
+      "explanation": "Dr. B. R. Ambedkar served as Chairman of the Drafting Committee of the Indian Constitution."
+    },
+    {
+      "id": "s6",
+      "subject": "Geography",
+      "question": "Which is the highest mountain peak in India (within Indian-administered territory)?",
+      "options": ["Everest", "Kanchenjunga", "Nanda Devi", "Anamudi"],
+      "correctIndex": 1,
+      "explanation": "Kanchenjunga (8,586 m) in Sikkim is the highest peak in Indian-administered territory."
+    },
+    {
+      "id": "s7",
+      "subject": "History",
+      "question": "Which Indian movement was started by Mahatma Gandhi in 1930 with the Dandi March?",
+      "options": ["Non-Cooperation Movement", "Civil Disobedience Movement", "Quit India Movement", "Swadeshi Movement"],
+      "correctIndex": 1,
+      "explanation": "The Salt Satyagraha (Dandi March) launched the Civil Disobedience Movement in March 1930."
+    },
+    {
+      "id": "s8",
+      "subject": "Economy",
+      "question": "What does GDP stand for in economics?",
+      "options": ["Gross Domestic Product", "General Domestic Price", "Gross Development Plan", "Global Debt Percentage"],
+      "correctIndex": 0,
+      "explanation": "GDP (Gross Domestic Product) measures the total value of goods and services produced inside a country."
+    },
+    {
+      "id": "s9",
+      "subject": "Maths",
+      "question": "What is 25% of 360?",
+      "options": ["75", "80", "90", "105"],
+      "correctIndex": 2,
+      "explanation": "25% = 1/4, and 360 / 4 = 90."
+    },
+    {
+      "id": "s10",
+      "subject": "Reasoning",
+      "question": "Which word does NOT belong to the group: Apple, Mango, Potato, Banana?",
+      "options": ["Apple", "Mango", "Potato", "Banana"],
+      "correctIndex": 2,
+      "explanation": "Potato is a vegetable (tuber); Apple, Mango, and Banana are fruits."
+    }
+  ]
+}
