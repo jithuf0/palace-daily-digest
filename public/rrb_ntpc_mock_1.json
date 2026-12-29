@@ -1,0 +1,129 @@
+{
+  "id": "rrb_ntpc_mini_1",
+  "title": "RRB NTPC Mini Mock Test #1",
+  "durationMinutes": 15,
+  "positiveMark": 1.0,
+  "negativeMark": 0.33,
+  "questions": [
+    {
+      "id": "q1",
+      "subject": "General Science",
+      "question": "Which organelle is known as the 'powerhouse of the cell'?",
+      "options": ["Ribosome", "Mitochondria", "Golgi apparatus", "Lysosome"],
+      "correctIndex": 1,
+      "explanation": "Mitochondria generate most of the cell's supply of ATP (energy) through cellular respiration."
+    },
+    {
+      "id": "q2",
+      "subject": "Indian Polity",
+      "question": "Which Article of the Indian Constitution deals with the Right to Equality before the Law?",
+      "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+      "correctIndex": 0,
+      "explanation": "Article 14 guarantees equality before the law and equal protection of the laws within India."
+    },
+    {
+      "id": "q3",
+      "subject": "Geography",
+      "question": "Which river is known as the 'Sorrow of Bihar'?",
+      "options": ["Damodar", "Kosi", "Son", "Gandak"],
+      "correctIndex": 1,
+      "explanation": "The Kosi River frequently changes its course and causes devastating floods in Bihar."
+    },
+    {
+      "id": "q4",
+      "subject": "History",
+      "question": "In which year was the Quit India Movement launched by Mahatma Gandhi?",
+      "options": ["1930", "1935", "1942", "1946"],
+      "correctIndex": 2,
+      "explanation": "The Quit India Movement was launched on 8 August 1942 at the Bombay session of the All-India Congress Committee."
+    },
+    {
+      "id": "q5",
+      "subject": "General Science",
+      "question": "What is the SI unit of electric resistance?",
+      "options": ["Volt", "Ampere", "Ohm", "Watt"],
+      "correctIndex": 2,
+      "explanation": "Electric resistance is measured in Ohms (Ω), named after physicist Georg Simon Ohm."
+    },
+    {
+      "id": "q6",
+      "subject": "Maths",
+      "question": "A train 150 m long passes a pole in 10 seconds. What is its speed in km/h?",
+      "options": ["45 km/h", "54 km/h", "60 km/h", "72 km/h"],
+      "correctIndex": 1,
+      "explanation": "Speed = 150 / 10 = 15 m/s. Converting to km/h: 15 × (18/5) = 54 km/h."
+    },
+    {
+      "id": "q7",
+      "subject": "Reasoning",
+      "question": "Find the missing number in the series: 2, 6, 12, 20, 30, ?",
+      "options": ["36", "40", "42", "48"],
+      "correctIndex": 2,
+      "explanation": "Differences increase by 2 (+4, +6, +8, +10, +12). So 30 + 12 = 42."
+    },
+    {
+      "id": "q8",
+      "subject": "Economy",
+      "question": "Which institution is responsible for issuing currency notes (except ₹1 notes) in India?",
+      "options": ["Ministry of Finance", "State Bank of India", "Reserve Bank of India", "SEBI"],
+      "correctIndex": 2,
+      "explanation": "The Reserve Bank of India (RBI) issues all currency notes except ₹1 notes, which are issued by the Ministry of Finance."
+    },
+    {
+      "id": "q9",
+      "subject": "General Science",
+      "question": "Which gas is primarily responsible for the greenhouse effect?",
+      "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Argon"],
+      "correctIndex": 2,
+      "explanation": "Carbon dioxide (CO₂) traps outgoing infrared radiation, driving the greenhouse effect."
+    },
+    {
+      "id": "q10",
+      "subject": "Indian Polity",
+      "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "options": ["President of India", "Vice President of India", "Prime Minister", "Speaker of Lok Sabha"],
+      "correctIndex": 1,
+      "explanation": "Under Article 64 of the Constitution, the Vice President of India serves as ex-officio Chairman of the Rajya Sabha."
+    },
+    {
+      "id": "q11",
+      "subject": "Geography",
+      "question": "Which is the largest freshwater lake in India?",
+      "options": ["Chilika Lake", "Wular Lake", "Dal Lake", "Sambhar Lake"],
+      "correctIndex": 1,
+      "explanation": "Wular Lake in Jammu & Kashmir is the largest freshwater lake in India (Chilika is brackish water)."
+    },
+    {
+      "id": "q12",
+      "subject": "Maths",
+      "question": "If the cost price of an article is ₹400 and it is sold at a 15% profit, what is the selling price?",
+      "options": ["₹440", "₹450", "₹460", "₹480"],
+      "correctIndex": 2,
+      "explanation": "Profit = 15% of 400 = ₹60. Selling price = 400 + 60 = ₹460."
+    },
+    {
+      "id": "q13",
+      "subject": "History",
+      "question": "Who built the Brihadeeswarar Temple at Thanjavur?",
+      "options": ["Rajaraja Chola I", "Rajendra Chola I", "Narasimhavarman I", "Krishnadevaraya"],
+      "correctIndex": 0,
+      "explanation": "The Brihadeeswarar Temple was completed in 1010 CE by Chola emperor Rajaraja Chola I."
+    },
+    {
+      "id": "q14",
+      "subject": "Reasoning",
+      "question": "If CAT is coded as 24 and DOG is coded as 26, what is the code for BAT?",
+      "options": ["21", "22", "23", "25"],
+      "correctIndex": 2,
+      "explanation": "Sum of alphabet positions: C(3)+A(1)+T(20)=24, D(4)+O(15)+G(7)=26, so B(2)+A(1)+T(20)=23."
+    },
+    {
+      "id": "q15",
+      "subject": "General Science",
+      "question": "What is the chemical symbol for Sodium?",
+      "options": ["So", "Sd", "Na", "Sn"],
+      "correctIndex": 2,
+      "explanation": "Sodium's symbol 'Na' comes from its Latin name 'Natrium'."
+    }
+  ]
+}
