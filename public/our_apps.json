@@ -4,15 +4,25 @@
       "badge": "OUR APP",
       "title": "Tactivore: Touch Synth & Beats",
       "subtitle": "Make music just by touching your screen",
-      "cta": "Install",
+      "cta": "INSTALL",
+      "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphav5L97AhtgUdtrHdgtcnSTIMyJK27LlqDVb27lVvDdBNwAycMLX241Tr0iO5tc-vHheX2Zjjk9dmcqBDJGx-XUHQV-9Ws=w416-h235-rw",
       "url": "https://play.google.com/store/apps/details?id=com.lordinn.tactivore"
-    }
+    },
     {
       "badge": "OUR APP",
       "title": "PDF TTS player",
       "subtitle": "Listen to Your PDFs",
-      "cta": "Install",
+      "cta": "INSTALL",
+      "imageUrl": "https://play-lh.googleusercontent.com/ftu10F2YPe-9iY6WAIBAZZ7KcAdtwkuqrSVqtdsXiQ7Ag9oZzrDDZuJstM57mZ-xHLNzBJNpoPjPySZAKmw7PTA=w416-h235-rw",
       "url": "https://play.google.com/store/apps/details?id=com.lordinn.pdf_player"
+    },
+    {
+      "badge": "MORE APPS",
+      "title": "Apps on Play Store",
+      "subtitle": "Explore all apps by Jithu Francis",
+      "cta": "VIEW",
+      "imageUrl": "",
+      "url": "https://play.google.com/store/apps/developer?id=LordInn"
     }
   ]
 }
