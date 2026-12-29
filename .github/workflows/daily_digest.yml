@@ -1,0 +1,39 @@
+name: Generate Daily Education Digest
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC (06:00 IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate daily_digest.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/generate_daily_digest.py
+
+      - name: Commit updated digest
+        run: |
+          if [ -z "$(git status --porcelain public/daily_digest.json)" ]; then
+            echo "No changes to public/daily_digest.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/daily_digest.json
+          git commit -m "chore: update daily education digest ($(date -u +%Y-%m-%d))"
+          git push
